@@ -8,10 +8,6 @@ namespace LinkedListWork
 {
     public class Node
     {
-
-
-
-
         public Node next;
         public object data;
 
@@ -20,7 +16,5 @@ namespace LinkedListWork
             data = d;
             next = null;
         }
-
-
     }
 }

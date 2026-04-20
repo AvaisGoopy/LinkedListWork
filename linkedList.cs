@@ -24,8 +24,6 @@ namespace LinkedListWork
             toAdd.next = head; //next of the new node is now the Head
             head = toAdd; //sets pointer up for next node
 
-
-
         }
 
         public void insertAfter(linkedList llist, Object val)
